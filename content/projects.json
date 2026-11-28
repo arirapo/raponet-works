@@ -1,0 +1,263 @@
+[
+  {
+    "title": "Traces Between",
+    "section": "work",
+    "year": "2026",
+    "url": "https://photodiary.gallery/experiment/",
+    "en": "An artistic installation exploring time, memory and photographic traces.",
+    "fi": "Aikaa, muistia ja valokuvallisia jälkiä tutkiva taiteellinen installaatio.",
+    "media": {
+      "src": "assets/images/traces-between.jpg",
+      "alt": {
+        "en": "Documentation of the Traces Between artwork",
+        "fi": "Traces Between -teoksen dokumentaatio"
+      },
+      "caption": {
+        "en": "Traces Between — 2026",
+        "fi": "Traces Between — 2026"
+      }
+    }
+  },
+  {
+    "title": "Photodiary",
+    "section": "work",
+    "year": "2010–",
+    "url": "https://photodiary.gallery",
+    "en": "A long-term daily photographic practice and visual research project.",
+    "fi": "Pitkäkestoinen päivittäisen valokuvauksen ja visuaalisen tutkimuksen projekti.",
+    "media": {
+      "src": "assets/images/photodiary.jpg",
+      "alt": {
+        "en": "Documentation of Photodiary",
+        "fi": "Photodiary – projektin dokumentaatio"
+      },
+      "caption": {
+        "en": "Photodiary",
+        "fi": "Photodiary"
+      }
+    }
+  },
+  {
+    "title": "A Memory Without an Owner",
+    "section": "lab",
+    "year": "2026–",
+    "en": "An experimental participatory artwork exploring the ownership of memory. In development.",
+    "fi": "Muistin omistajuutta tutkiva kokeellinen osallistava verkkoteos. Kehitteillä.",
+    "media": {
+      "src": "assets/images/memory.jpg",
+      "alt": {
+        "en": "Documentation of A Memory Without an Owner",
+        "fi": "A Memory Without an Owner – projektin dokumentaatio"
+      },
+      "caption": {
+        "en": "A Memory Without an Owner",
+        "fi": "A Memory Without an Owner"
+      }
+    }
+  },
+  {
+    "title": "Cradle",
+    "section": "work",
+    "year": "2026",
+    "url": "https://photodiarygame.com/cradle/index.html",
+    "en": "An experimental environment connecting physical and digital experiences.",
+    "fi": "Fyysisiä ja digitaalisia kokemuksia yhdistävä kokeellinen ympäristö.",
+    "media": {
+      "src": "assets/images/cradle.jpg",
+      "alt": {
+        "en": "Documentation of Cradle",
+        "fi": "Cradle – projektin dokumentaatio"
+      },
+      "caption": {
+        "en": "Cradle",
+        "fi": "Cradle"
+      }
+    }
+  },
+  {
+    "title": "Portfolio Engine",
+    "section": "products",
+    "year": "2026–",
+    "en": "An independent, multilingual portfolio publishing engine. Version 0.1.3.",
+    "fi": "Itsenäinen monikielinen portfolion julkaisumoottori. Versio 0.1.3.",
+    "media": {
+      "src": "assets/images/portfolio-engine.jpg",
+      "alt": {
+        "en": "Documentation of Portfolio Engine",
+        "fi": "Portfolio Engine – projektin dokumentaatio"
+      },
+      "caption": {
+        "en": "Portfolio Engine",
+        "fi": "Portfolio Engine"
+      }
+    }
+  },
+  {
+    "title": "Creative Coding",
+    "section": "lab",
+    "year": "2026–",
+    "en": "Generative art, SVG experiments, autostereograms and interactive browser-based experiences.",
+    "fi": "Generatiivinen taide, SVG-kokeilut, autostereogrammit ja vuorovaikutteiset selainpohjaiset toteutukset.",
+    "titles": {
+      "en": "Creative Coding",
+      "fi": "Luova koodaus"
+    },
+    "media": {
+      "src": "assets/images/creative-coding.jpg",
+      "alt": {
+        "en": "Documentation of Creative Coding",
+        "fi": "Luova koodaus – projektin dokumentaatio"
+      },
+      "caption": {
+        "en": "Creative Coding",
+        "fi": "Luova koodaus"
+      }
+    }
+  },
+  {
+    "title": "Creative & Cultural Production",
+    "section": "practice",
+    "year": "01",
+    "en": "Concept development, cultural production, project coordination and multidisciplinary collaboration.",
+    "fi": "Konseptisuunnittelu, kulttuurituotanto, projektien koordinointi ja monialainen yhteistyö.",
+    "titles": {
+      "en": "Creative & Cultural Production",
+      "fi": "Luova tuotanto ja kulttuurituotanto"
+    }
+  },
+  {
+    "title": "Digital Experiences & Creative Technology",
+    "section": "practice",
+    "year": "02",
+    "en": "Interactive environments, digital interfaces, web applications, 360 experiences and creative coding.",
+    "fi": "Interaktiiviset ympäristöt, digitaaliset käyttöliittymät, verkkosovellukset, 360-kokemukset ja luova koodaus.",
+    "titles": {
+      "en": "Digital Experiences & Creative Technology",
+      "fi": "Digitaaliset kokemukset ja luova teknologia"
+    }
+  },
+  {
+    "title": "Education & Learning Innovation",
+    "section": "practice",
+    "year": "03",
+    "en": "Educational development projects, online pedagogy, game-based learning, digital learning environments and pedagogical applications of artificial intelligence.",
+    "fi": "Pedagogiset kehittämishankkeet, verkkopedagogiikka, pelillisyys, digitaaliset oppimisympäristöt ja tekoälyn pedagogiset sovellukset.",
+    "titles": {
+      "en": "Education & Learning Innovation",
+      "fi": "Pedagogiikka ja oppimisen innovaatiot"
+    }
+  },
+  {
+    "title": "Visual Communication & Design",
+    "section": "practice",
+    "year": "04",
+    "en": "Photography, art direction, graphic design, visual concepts and editorial design.",
+    "fi": "Valokuvaus, art direction, graafinen suunnittelu, visuaaliset konseptit ja julkaisusuunnittelu.",
+    "titles": {
+      "en": "Visual Communication & Design",
+      "fi": "Visuaalinen viestintä ja suunnittelu"
+    }
+  },
+  {
+    "title": "Writing, Research & Publishing",
+    "section": "practice",
+    "year": "05",
+    "en": "Creative writing, essays, methodological publications, digital publishing and independent research.",
+    "fi": "Luova kirjoittaminen, esseet, menetelmäjulkaisut, digitaalinen julkaiseminen ja itsenäinen tutkimus.",
+    "titles": {
+      "en": "Writing, Research & Publishing",
+      "fi": "Kirjoittaminen, tutkimus ja julkaiseminen"
+    }
+  },
+  {
+    "title": "Artistic & Experimental Practices",
+    "section": "practice",
+    "year": "06",
+    "en": "Visual art, photographic practices, installations, generative art and participatory experiences.",
+    "fi": "Kuvataide, valokuvallinen praktiikka, installaatiot, generatiivinen taide ja osallistavat kokemukset.",
+    "titles": {
+      "en": "Artistic & Experimental Practices",
+      "fi": "Taiteellinen ja kokeellinen toiminta"
+    }
+  },
+  {
+    "title": "Independent Product Development",
+    "section": "practice",
+    "year": "07",
+    "en": "Independent software, digital publishing tools, games, prototypes and experimental products.",
+    "fi": "Itsenäiset ohjelmistot, digitaaliset julkaisutyökalut, pelit, prototyypit ja kokeelliset tuotteet.",
+    "titles": {
+      "en": "Independent Product Development",
+      "fi": "Itsenäinen tuotekehitys"
+    }
+  },
+  {
+    "title": "Zine Engine",
+    "section": "lab",
+    "year": "R&D",
+    "en": "Experimental tools for independent digital publishing.",
+    "fi": "Kokeellisia työkaluja itsenäiseen digitaaliseen julkaisemiseen.",
+    "media": {
+      "src": "assets/images/zine-engine.jpg",
+      "alt": {
+        "en": "Documentation of Zine Engine",
+        "fi": "Zine Engine – projektin dokumentaatio"
+      },
+      "caption": {
+        "en": "Zine Engine",
+        "fi": "Zine Engine"
+      }
+    }
+  },
+  {
+    "title": "Longread Engine",
+    "section": "lab",
+    "year": "R&D",
+    "en": "Experiments in interactive essays and web-based storytelling.",
+    "fi": "Vuorovaikutteisten esseiden ja verkkokerronnan kokeiluja.",
+    "media": {
+      "src": "assets/images/longread-engine.jpg",
+      "alt": {
+        "en": "Documentation of Longread Engine",
+        "fi": "Longread Engine – projektin dokumentaatio"
+      },
+      "caption": {
+        "en": "Longread Engine",
+        "fi": "Longread Engine"
+      }
+    }
+  },
+  {
+    "title": "Interactive Environments",
+    "section": "lab",
+    "year": "R&D",
+    "en": "QR-based experiences, 360 environments and playful interfaces.",
+    "fi": "QR-pohjaiset kokemukset, 360-ympäristöt ja leikilliset käyttöliittymät.",
+    "titles": {
+      "en": "Interactive Environments",
+      "fi": "Vuorovaikutteiset ympäristöt"
+    },
+    "media": {
+      "src": "assets/images/interactive.jpg",
+      "alt": {
+        "en": "Documentation of Interactive Environments",
+        "fi": "Vuorovaikutteiset ympäristöt – projektin dokumentaatio"
+      },
+      "caption": {
+        "en": "Interactive Environments",
+        "fi": "Vuorovaikutteiset ympäristöt"
+      }
+    }
+  },
+  {
+    "title": "Independent Business Tools",
+    "section": "lab",
+    "year": "R&D",
+    "en": "Personal prototypes for invoicing and lightweight business administration.",
+    "fi": "Omaan käyttöön kehitettyjä laskutuksen ja kevyen taloushallinnon prototyyppejä.",
+    "titles": {
+      "en": "Independent Business Tools",
+      "fi": "Itsenäisen yrittäjän työkalut"
+    }
+  }
+]

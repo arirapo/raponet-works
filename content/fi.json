@@ -1,0 +1,54 @@
+{
+  "identity": "Itsenäinen luova tuotanto",
+  "slogan": "Ideoista todellisuutta.",
+  "disciplines": "Taide · Teknologia · Pedagogiikka · Kulttuuri",
+  "location": "Itsenäinen · Suomi · Maailma",
+  "artistLink": "Taiteilijan portfolio",
+  "intro": "Itsenäistä luovaa toimintaa taiteen, teknologian, pedagogiikan ja inhimillisen kokemuksen rajapinnoilla.",
+  "sections": [
+    {
+      "id": "work",
+      "title": "Valikoidut tuotannot",
+      "description": "Valikoituja tuotantoja, taiteellisia projekteja ja digitaalisia kokemuksia."
+    },
+    {
+      "id": "practice",
+      "title": "Luova toiminta",
+      "description": "Ideoiden, osaamisalueiden ja teknologioiden yhdistämistä. Luova toimintani perustuu vuosikymmenten aikana kertyneeseen monialaiseen ammatilliseen kokemukseen."
+    },
+    {
+      "id": "lab",
+      "title": "Luova laboratorio",
+      "description": "Tila uteliaisuudelle, luovalle koodaukselle, itsenäiselle tutkimukselle, kokeiluille ja tuotekehitykselle."
+    },
+    {
+      "id": "products",
+      "title": "Tuotteet ja julkaisut",
+      "description": "Itsenäisiä ohjelmistoja, vuorovaikutteisia kokemuksia, koulutusmateriaaleja ja julkaisuja."
+    },
+    {
+      "id": "about",
+      "title": "Tietoa",
+      "description": "Raponet on Ari Rapon itsenäinen luova tuotantoympäristö, joka yhdistää kulttuurituotannon, kuvataiteen, koulutusteknologian ja digitaalisen kehittämisen osaamista.",
+      "paragraphs": [
+        "Olen Suomessa toimiva itsenäinen luova tuottaja, kuvataiteilija ja digitaalisten kokemusten kehittäjä.",
+        "Ammatillinen taustani yhdistää valokuvauksen, visuaalisen viestinnän, kulttuurituotannon, koulutusteknologian ja digitaalisen kehittämisen.",
+        "Olen osallistunut yli kahden vuosikymmenen ajan pedagogisten kehittämishankkeiden suunnitteluun, koordinointiin ja toteuttamiseen yhdistäen uusia teknologioita tarkoituksenmukaisiin pedagogisiin toimintatapoihin.",
+        "Koulutustaustani yhdistää kulttuurituotannon, kasvatustieteen, yhteisöpedagogiikan ja kuvataiteen.",
+        "Raponet jatkaa aikaisempaa itsenäistä digitaalista tuotantotoimintaani ja laajentaa sitä luovan teknologian, taiteellisen tutkimuksen ja itsenäisen tuotekehityksen alueille.",
+        "Arvostan luovaa vapautta, uteliaisuutta, itsenäisyyttä ja merkityksellistä yhteistyötä."
+      ]
+    },
+    {
+      "id": "collaborate",
+      "title": "Yhteistyö",
+      "description": "Hyvät projektit alkavat usein keskustelusta, yhteisestä uteliaisuudesta tai odottamattomasta ideasta.",
+      "paragraphs": [
+        "Olen avoin yhteistyölle taiteen, teknologian, pedagogiikan, kulttuurin ja itsenäisen luovan tuotannon alueilla.",
+        "Arvostan itsenäisyyttä, keskinäistä kunnioitusta, uteliaisuutta ja yhteistä päämäärää.",
+        "Kaikkien yhteistyöprojektien ei tarvitse olla suuria, monimutkaisia tai kaupallisesti kunnianhimoisia.",
+        "Onko sinulla kiinnostava idea? Tutkitaan sitä yhdessä."
+      ]
+    }
+  ]
+}

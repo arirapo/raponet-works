@@ -1,0 +1,15 @@
+{
+  "name": "raponet",
+  "suffix": ".works",
+  "version": "0.1.3",
+  "defaultLanguage": "en",
+  "languages": [
+    "en",
+    "fi"
+  ],
+  "artistUrl": "https://photodiary.gallery",
+  "creator": "Ari Rapo",
+  "contact": {
+    "email": "raponet.works@gmail.com"
+  }
+}

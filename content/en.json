@@ -1,0 +1,54 @@
+{
+  "identity": "Independent Creative Production",
+  "slogan": "Ideas into existence.",
+  "disciplines": "Art · Technology · Education · Culture",
+  "location": "Independent · Finland · Worldwide",
+  "artistLink": "Visual art portfolio",
+  "intro": "An independent creative initiative exploring the intersections of art, technology, education and human experience.",
+  "sections": [
+    {
+      "id": "work",
+      "title": "Selected Work",
+      "description": "Selected productions, artistic projects and digital experiences."
+    },
+    {
+      "id": "practice",
+      "title": "Creative Practice",
+      "description": "Connecting ideas, disciplines and technologies. My creative practice brings together decades of professional experience across multiple fields."
+    },
+    {
+      "id": "lab",
+      "title": "Creative Lab",
+      "description": "A space for curiosity, creative coding, independent research, experiments and product development."
+    },
+    {
+      "id": "products",
+      "title": "Products & Publications",
+      "description": "Independent software, interactive experiences, educational materials and publications."
+    },
+    {
+      "id": "about",
+      "title": "About",
+      "description": "Raponet is an independent creative initiative by Ari Rapo, bringing together experience in cultural production, visual arts, educational technology and digital development.",
+      "paragraphs": [
+        "I am an independent creative producer, visual artist and developer of digital experiences based in Finland.",
+        "My professional background spans photography, visual communication, cultural production, educational technology and digital development.",
+        "For more than two decades, I have been involved in the development, coordination and production of educational innovation projects, connecting emerging technologies with meaningful pedagogical practices.",
+        "My academic background brings together cultural production, educational sciences, community education and visual arts.",
+        "Raponet continues an earlier independent digital production practice, now expanding into new forms of creative technology, artistic research and independent product development.",
+        "I value creative freedom, curiosity, independence and meaningful collaboration."
+      ]
+    },
+    {
+      "id": "collaborate",
+      "title": "Collaborate",
+      "description": "Good projects often begin with a conversation, a shared curiosity or an unexpected idea.",
+      "paragraphs": [
+        "I am open to collaborations across art, technology, education, culture and independent creative production.",
+        "I value independence, mutual respect, curiosity and a shared sense of purpose.",
+        "Not every collaboration needs to be large, complex or commercially ambitious. Sometimes a small, simple project can be just as meaningful.",
+        "Have an interesting idea? Let's explore it."
+      ]
+    }
+  ]
+}
